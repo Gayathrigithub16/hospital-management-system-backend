@@ -10,6 +10,7 @@ const profileRoutes = require("./routes/profileRoutes");
 const doctorRoutes = require("./routes/doctorRoutes");
 const patientRoutes = require("./routes/patientRoutes");
 const appointmentRoutes = require("./routes/appointmentRoutes");
+const dashboardRoutes = require("./routes/dashboard");
 
 // Initialize App
 const app = express();
@@ -24,6 +25,7 @@ app.use("/api/profile", profileRoutes);
 app.use("/api/doctors", doctorRoutes);
 app.use("/api/patients", patientRoutes);
 app.use("/api/appointments", appointmentRoutes);
+app.use("/dashboard", dashboardRoutes);
 
 // Home Route
 app.get("/", (req, res) => {
